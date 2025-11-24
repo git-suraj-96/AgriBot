@@ -1,0 +1,111 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: white;
+}
+
+nav{
+    width: 100%;
+    height: 5rem;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+nav div{
+    display: flex;
+}
+
+nav div div img{
+    width: 76px;
+}
+
+.logo-name{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-left: 20px;
+}
+
+.logo-name h2{
+    font-size: 28px;
+    font-family: Inter, "Noto Sans", sans-serif;
+}
+
+main{
+    border: 1px solid gray;
+    width: 100%;
+    height: 88%;
+    background-image: url("/images/agriclture-field-image.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.main-ke-upper{
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    background-color: #00000073;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+}
+
+.main-ke-upper h1{
+        font-size: 3rem;
+    font-family: sans-serif;
+    padding: 5px;
+    text-align: center;
+}
+.main-ke-upper p{
+        text-align: center;
+    width: 40%;
+    font-size: 18px;
+    font-family: emoji;
+}
+
+.main-ke-upper a{
+    width: 20rem;
+    height: 3rem;
+    margin-top: 4rem;
+    background-color: #607703c2;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 29px;
+    font-family: system-ui;
+    transition: 0.5s ease-in-out;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 10px;
+}
+
+.main-ke-upper a:hover{
+    transform: scale(1.1);
+}
+
+@media (max-width:600px) {
+    .logo-name h2{
+        font-size: 24px;
+    }
+    .main-ke-upper h1{
+        font-size: 25px;
+    }
+    .main-ke-upper p {
+    text-align: center;
+    width: 87%;
+    font-size: 14px;
+    font-family: emoji;
+}
+}
